@@ -7,7 +7,8 @@ Using this assignment, we make something useful for our lives ;)
 This practice follows the KISS (Keep It Simple Stupid) principle both in the code and in this text. Nowadays it is easy for an LLM to generate text, so our understanding is that less text with more meaning is better. Please understand this concreteness and compaction of the text as respect for the reader: text is cheap now, and any reader can be easily flooded by AI-generated text.
 
 > Lo bueno si breve, dos veces bueno
->                   Baltasar Gracián
+>
+> - _Baltasar Gracián_
 
 The application can be accessed live at https://recome.rtom.eu/ with the user `im` and the password `hungry`.
 
