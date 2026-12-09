@@ -21,6 +21,10 @@ The application can be accessed live at https://recome.rtom.eu/ with the user `i
 
 [![Watch the video](recome-video-thumbnail.jpg)](https://github.com/uib-gin3/adiu-recome/releases/download/v1.0-demo/recome-video.mp4)
 
+https://github.com/uib-gin3/adiu-recome/releases/download/v1.0-demo/recome-video.mp4
+
+[![Watch the video](recome-video-thumbnail.jpg)](https://github.com/uib-gin3/adiu-recome/blob/main/recome-video.mp4)
+
 ## Description
 
 ReCome keeps your recipes, the food you have at home and the menu of the week. From the menu it builds a shopping list, and a dashboard compares the week against balanced-diet criteria. The interface is written in Catalan, Spanish and English, and it is strictly black and white for convenience, aesthetics and simplicity. The idea is to use it with a Kindle or an e-ink-like device stuck to the fridge; that way it is easy to see the recipes or the menu.
