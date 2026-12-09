@@ -21,9 +21,6 @@ The application can be accessed live at https://recome.rtom.eu/ with the user `i
 
 [![Watch the video](recome-video-thumbnail.jpg)](https://github.com/uib-gin3/adiu-recome/releases/download/v1.0-demo/recome-video.mp4)
 
-https://github.com/uib-gin3/adiu-recome/releases/download/v1.0-demo/recome-video.mp4
-
-[![Watch the video](recome-video-thumbnail.jpg)](https://github.com/uib-gin3/adiu-recome/blob/main/recome-video.mp4)
 
 ## Description
 
